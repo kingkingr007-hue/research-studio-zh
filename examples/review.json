@@ -1,0 +1,36 @@
+{
+  "documents": [
+    "note.md"
+  ],
+  "terms": {
+    "光谱夹角": "光谱角"
+  },
+  "flag": [
+    "已完全解决"
+  ],
+  "facts": [
+    {
+      "name": "模拟场景数",
+      "pattern": "(\\d+) 个模拟场景",
+      "expected": 12,
+      "numeric": true
+    }
+  ],
+  "sources": {
+    "simulation": {
+      "title": "合成实验生成程序",
+      "source": "demo.py",
+      "locator": "demo 函数的模拟观测循环",
+      "status": "checked"
+    }
+  },
+  "formula_checks": [
+    {
+      "anchor": "G =",
+      "contains": [
+        "A_{\\rm base} - A_{\\rm trial}",
+        "\\tag{1}"
+      ]
+    }
+  ]
+}

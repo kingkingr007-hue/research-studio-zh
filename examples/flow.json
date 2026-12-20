@@ -1,0 +1,99 @@
+{
+  "title": "成像与重建流程示意",
+  "nodes": [
+    {
+      "id": "n0",
+      "label": "光源",
+      "position": [
+        35,
+        110
+      ]
+    },
+    {
+      "id": "n1",
+      "label": "透镜",
+      "position": [
+        270,
+        110
+      ],
+      "shape": "lens"
+    },
+    {
+      "id": "n2",
+      "label": "探测器",
+      "position": [
+        505,
+        110
+      ]
+    },
+    {
+      "id": "n3",
+      "label": "特征提取",
+      "position": [
+        740,
+        110
+      ]
+    },
+    {
+      "id": "n4",
+      "label": "输出光谱",
+      "position": [
+        975,
+        110
+      ]
+    },
+    {
+      "id": "n5",
+      "label": "参考光谱",
+      "position": [
+        505,
+        340
+      ]
+    },
+    {
+      "id": "n6",
+      "label": "损失函数",
+      "position": [
+        740,
+        340
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "n0",
+      "to": "n1",
+      "kind": "light"
+    },
+    {
+      "from": "n1",
+      "to": "n2",
+      "kind": "light"
+    },
+    {
+      "from": "n2",
+      "to": "n3",
+      "kind": "data"
+    },
+    {
+      "from": "n3",
+      "to": "n4",
+      "kind": "data"
+    },
+    {
+      "from": "n4",
+      "to": "n6",
+      "kind": "train"
+    },
+    {
+      "from": "n5",
+      "to": "n6",
+      "kind": "train"
+    },
+    {
+      "from": "n6",
+      "to": "n3",
+      "kind": "train"
+    }
+  ]
+}
